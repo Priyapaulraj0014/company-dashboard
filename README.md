@@ -1,16 +1,62 @@
-# React + Vite
+# 🏢 CorpHQ — Enterprise Company Dashboard (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive company management dashboard built with React 18 and Redux Toolkit.
 
-Currently, two official plugins are available:
+## 🔗 Related Repos
+- **Backend API:** [company-dashboard-api](https://github.com/Priyapaulraj0014/company-dashboard-api)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Tech Stack
+| Technology | Purpose |
+|-----------|---------|
+| React 18 + Vite | UI Framework |
+| Redux Toolkit | State Management |
+| Bootstrap 5 | Styling |
+| Recharts | Analytics Charts |
+| React Router v6 | Navigation |
+| Axios | API Requests |
 
-## React Compiler
+## ✨ Features
+- 🔐 JWT Authentication (Login/Logout)
+- 👥 Role Management (Admin, Manager, Employee)
+- 👨‍💼 Employee Directory (CRUD + Grid/List views)
+- 📋 Project Management with Kanban board
+- ✅ Task Management with drag & drop
+- 📊 Analytics with interactive charts
+- 🔔 Notifications system
+- 📁 File Manager
+- 📅 Calendar with events
+- 🌙 Dark / Light theme toggle
+- 📱 Fully responsive mobile UI
+- 🕐 Activity Log / Audit Trail
+- ⚙️ Settings (Profile, Password, Company)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🔑 Demo Credentials
+| Role | Email | Password |
+|------|-------|----------|
+| 👑 Admin | admin@company.com | password |
+| 👔 Manager | manager@company.com | password |
+| 👤 Employee | employee@company.com | password |
 
-## Expanding the ESLint configuration
+## 🛠️ Installation
+```bash
+git clone https://github.com/Priyapaulraj0014/company-dashboard.git
+cd company-dashboard
+npm install
+npm run dev
+# App running at http://localhost:5173
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📸 Pages
+- Dashboard with charts & activity feed
+- Employee directory with search & filters
+- Project management with Kanban board
+- Analytics with pie & area charts
+- Calendar with events
+- File Manager
+- Notifications
+- Settings with dark mode
+
+## 👩‍💻 Developer
+**Jeya Priya C** — Full Stack Developer
+- 🐙 GitHub: [@Priyapaulraj0014](https://github.com/Priyapaulraj0014)
+- 💼 LinkedIn: [jeyapriyacp14](https://linkedin.com/in/jeyapriyacp14/)
